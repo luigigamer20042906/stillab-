@@ -1,0 +1,19 @@
+STIL lab - sitio web (version 3D)
+
+COMO VERLO
+Descomprime la carpeta completa y abre index.html con doble clic (Chrome, Edge, Firefox o Safari).
+
+COMO PUBLICARLO EN TU GITHUB PAGES
+1. En tu repositorio stilab-portafolio- borra los archivos viejos (index.html, styles.css, script.js, projects-data.js, assets/, capturas/).
+2. Sube TODO el contenido de esta carpeta (index.html debe quedar en la raiz del repositorio).
+3. Espera 1 o 2 minutos y recarga tu enlace de GitHub Pages.
+
+COMO EDITARLO
+- script.js, bloque CONFIG (arriba): correo, Instagram, WhatsApp y precios "desde".
+  * WhatsApp: pon el numero con codigo de pais, sin + ni espacios. Ejemplo: '593991234567'. Mientras este vacio, el boton no aparece.
+  * Precios: cambia null por un numero (ejemplo: 150) y aparece "Desde $150". Con null dice "Cotizacion a medida".
+- script.js, bloque SERVICES: textos y listas de cada servicio.
+- projects.js: titulos, descripciones, imagenes y categorias de los 12 proyectos. Las tarjetas del anillo 3D salen de aqui (primera imagen de cada proyecto).
+- styles.css: colores y tipografia (variables al inicio, en :root).
+
+Tipografia: Host Grotesk (licencia SIL OFL, libre). Colores: negro #0B0B0B, hielo #F4F5F2, azul #2F3BFF, lima #D4FF3A.
